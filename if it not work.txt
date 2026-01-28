@@ -1,0 +1,4 @@
+open command promt
+python --version
+python -m pip install pygame chess stockfish
+pip show pygame chess stockfish
